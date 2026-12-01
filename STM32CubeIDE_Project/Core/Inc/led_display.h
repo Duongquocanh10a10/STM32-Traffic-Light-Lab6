@@ -9,6 +9,7 @@ void setPedestrianLight(int pedA, int pedB);
 void toggleNightAmberLEDs(void);
 void turnOffAllTrafficLEDs(void);
 
+void display7SEG(int num);
 void update7SEG(int index);
 void updateCountdownBuffer(void);
 void clearAll7SEG(void);
